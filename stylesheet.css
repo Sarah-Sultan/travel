@@ -1,0 +1,100 @@
+.container-fluid{
+    padding-left: 100px;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    text-transform: capitalize;
+    font-weight: bold;
+}
+.btn{
+    background-color: rgb(192, 192, 251) !important;
+}
+.btn:hover{
+    color: white !important;
+    background-color: rgb(91, 91, 252) !important;
+}
+.navbar-brand{
+    font-size: 35px;
+}
+.logo{
+    color: rgb(169, 169, 252);
+}
+.img-fluid {
+    width: 100%;
+  height: 500px;
+  background-image: 
+   linear-gradient(
+      rgba(0, 0, 0, 0.3), 
+      rgba(0, 0, 0, 0.3)
+    ) ,url("./src/banner.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.h1{
+    padding-top: 150px;
+}
+.btn1{
+    display: flex;
+    justify-content: center;
+     background-color: rgb(192, 192, 251);
+     padding: 10px;
+     border-radius: 10px;
+    margin-left: 45%;
+
+}
+.btn1:hover:hover{
+    color: white;
+    background-color: rgb(91, 91, 252);
+}
+.boxxx{
+    display: flex;
+    flex-direction: row;
+    gap: 40px;    
+}
+.form{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding: 20px;
+    border-radius: 10px;
+    width: 100%;
+}
+.form-control{
+    border-radius: 10px;
+    padding: 10px;
+    width: 100%;
+}
+.package{
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+    padding: 50px;
+    justify-content: center;
+}
+.card1{
+    border-radius: 2.78px;
+}
+.boxxx1{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    padding-bottom: 70px;
+}
+.icon{
+    font-size: 100px;
+    color: rgb(143, 143, 251);
+    padding-left: 80px;
+    padding-top: 10px;
+}
+.ic1{
+    color: rgb(143, 143, 249);
+    font-size: 40px;
+    border-radius: 100%;
+}
+.ravel{
+    padding-top: 200px;}
+
+
+.end{
+    padding-bottom: 100px;
+}
